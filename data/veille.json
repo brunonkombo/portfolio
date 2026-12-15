@@ -1,11 +1,11 @@
 {
   "version": 1,
   "status": "ready",
-  "generated_at": "2026-12-11T23:25:20.904112+00:00",
-  "checked_at": "2026-12-11T23:25:20.904098+00:00",
+  "generated_at": "2026-12-15T01:34:27.592668+00:00",
+  "checked_at": "2026-12-15T01:34:27.592627+00:00",
   "budget": {
     "month": "2026-12",
-    "calls": 7
+    "calls": 9
   },
   "processed_ids": [
     "00c0d50ee486abcb00dc",
@@ -14,11 +14,65 @@
     "69e02bce673167be0d5c",
     "6e34c53e954ceae55f78",
     "7715f4c3a35e4345dc52",
+    "a8f80b84465a8b236d36",
     "cc4ac10108b54cd524ba",
+    "dbe3e58ab6846be2558e",
     "dd3d6057811a8775f1ca",
     "edd247100ee5207c73a1"
   ],
   "articles": [
+    {
+      "id": "a8f80b84465a8b236d36",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "source_title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-12T03:20:24+00:00",
+      "title": "Menaces d'attaques autonomes et sécurisation des serveurs",
+      "summary": "Cet article analyse l'utilisation par des cybercriminels de cadres d'attaques autonomes basés sur l'intelligence artificielle, tel qu'ARTEX, pour automatiser et accélérer l'exploitation de vulnérabilités sur ASP.NET et IIS. L'auteur souligne que l'application de correctifs de sécurité ne suffit pas si les attaquants ont dérobé des clés de sécurité ou des informations d'identification. Il recommande de combiner les mises à jour logicielles avec une surveillance renforcée, l'isolation des serveurs compromis, la rotation des secrets applicatifs et un durcissement global de l'authentification et des accès aux infrastructures cloud.",
+      "key_points": [
+        "Utilisation de cadres d'attaque autonomes par IA pour accélérer la compromission",
+        "Exploitation active de vulnérabilités critiques sur ASP.NET et IIS",
+        "Nécessité de renouveler les secrets et clés de sécurité après un correctif"
+      ],
+      "sisr": "Mettre en place un plan de remédiation combinant correctifs de serveurs Web et rotation systématique des clés de chiffrement et secrets applicatifs.",
+      "limits": "Discours éditeur émanant de Microsoft, absence de validation indépendante des scénarios d'attaque décrits.",
+      "metrics": [],
+      "why_important": "L'automatisation par l'IA accélère radicalement les phases d'intrusion, réduisant le délai de réaction des équipes. Cela oblige les administrateurs à automatiser la détection et à durcir immédiatement la gestion des secrets.",
+      "admin_use": "Compétence : Auditer et révoquer les secrets applicatifs et les clés de machines compromises. Action de lab : Configurer un script de rotation automatique des secrets sur un serveur Web IIS de test.",
+      "engineer_use": "Décision : Imposer une authentification résistante au phishing et segmenter les accès au plan applicatif. Critère de validation : Impossibilité totale d'utiliser des méthodes d'authentification historiques.",
+      "topic": "risques",
+      "generated_at": "2026-12-15T01:34:27.592610+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
+    {
+      "id": "dbe3e58ab6846be2558e",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "source_title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-14T18:45:07+00:00",
+      "title": "Attaque par chaîne d'approvisionnement via un cadre offensif agentique",
+      "summary": "Un incident de supply chain a touché des centaines d'organisations via le canal de mise à jour d'un logiciel de diagnostic. Les attaquants ont exploité un cadre offensif agentique pour automatiser et itérer rapidement des scripts de collecte d'informations d'identification. L'analyse met en évidence des révisions de scripts très rapprochées dans le temps, un nommage structuré par identifiants d'intention et des mécanismes de persistance s'appuyant sur les dossiers de démarrage et des tâches planifiées.",
+      "key_points": [
+        "Compromission d'un canal de mise à jour logicielle pour distribuer des charges malveillantes.",
+        "Utilisation présumée d'un cadre offensif agentique pour générer et réviser rapidement des scripts.",
+        "Persistance et exécution automatisée via les dossiers de démarrage et des scripts VBS/PowerShell."
+      ],
+      "sisr": "Auditer et surveiller l'intégrité des canaux de mise à jour des logiciels tiers et analyser les flux de connexions vers les serveurs de téléchargement pour détecter des modifications de scripts inhabituelles.",
+      "limits": "Discours éditeur basé sur une analyse de menaces, absence de validation indépendante des attributions exactes du framework.",
+      "metrics": [],
+      "why_important": "L'utilisation de cadres offensifs agentiques permet aux attaquants d'itérer et de modifier leurs scripts à un rythme machine, réduisant drastiquement le temps de réaction des équipes de défense. Cela oblige les administrateurs à repenser la supervision des endpoints et l'intégrité des processus de mise à jour.",
+      "admin_use": "Compétence : Analyser les journaux d'exécution des scripts de démarrage et des processus wscript. Action de lab : Configurer une règle de supervision pour détecter la création de fichiers VBS suspects dans les dossiers de démarrage.",
+      "engineer_use": "Décision : Isoler et valider cryptographiquement tous les canaux de mise à jour logicielle tiers. Critère : Implémentation d'une vérification de signature obligatoire pour tout binaire ou script récupéré sur un dépôt distant.",
+      "topic": "risques",
+      "generated_at": "2026-12-15T01:34:24.102630+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
     {
       "id": "318243fd3323f274fb5f",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
@@ -216,7 +270,7 @@
     {
       "source": "Microsoft Security",
       "status": "ok",
-      "candidates": 3
+      "candidates": 4
     },
     {
       "source": "Cloudflare Blog",
