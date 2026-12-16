@@ -1,11 +1,11 @@
 {
   "version": 1,
   "status": "ready",
-  "generated_at": "2026-12-15T01:34:27.592668+00:00",
-  "checked_at": "2026-12-15T01:34:27.592627+00:00",
+  "generated_at": "2026-12-16T17:12:35.337432+00:00",
+  "checked_at": "2026-12-16T17:12:35.337418+00:00",
   "budget": {
     "month": "2026-12",
-    "calls": 9
+    "calls": 10
   },
   "processed_ids": [
     "00c0d50ee486abcb00dc",
@@ -18,9 +18,36 @@
     "cc4ac10108b54cd524ba",
     "dbe3e58ab6846be2558e",
     "dd3d6057811a8775f1ca",
-    "edd247100ee5207c73a1"
+    "edd247100ee5207c73a1",
+    "ff54bb598a14b0133036"
   ],
   "articles": [
+    {
+      "id": "ff54bb598a14b0133036",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "source_title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-15T19:15:00+00:00",
+      "title": "Gouvernance et sécurité des agents IA",
+      "summary": "L'article aborde l'évolution de la sécurité des intelligences artificielles vers la gestion de la posture de sécurité (AI-SPM), se concentrant sur les agents autonomes, les identités, les données sensibles et les risques d'exposition. Il mentionne une évaluation d'analystes plaçant un acteur du marché parmi les leaders. Les équipes doivent découvrir les actifs, surveiller les connexions et appliquer la conformité aux réglementations.",
+      "key_points": [
+        "Transition vers la gouvernance des agents autonomes et de leurs accès.",
+        "Nécessité de découvrir les actifs d'IA, y compris le shadow AI.",
+        "Importance de relier les alertes IA au contexte des identités et des données."
+      ],
+      "sisr": "Mettre en place une supervision des accès des agents IA et de leur exposition aux données sensibles dans l'infrastructure cloud.",
+      "limits": "Discours éditeur et rapport d'analystes, absence de validation technique indépendante des fonctionnalités présentées.",
+      "metrics": [],
+      "why_important": "La sécurité passe de l'inventaire des modèles à la gestion des droits des agents autonomes. Cela permet de limiter l'exposition des données sensibles face aux nouveaux usages.",
+      "admin_use": "Auditer les autorisations et les identités non humaines connectées aux applications d'intelligence artificielle. Réaliser un lab de cartographie des accès d'un agent sur un environnement de test.",
+      "engineer_use": "Intégrer ou rejeter une solution AI-SPM centralisée selon sa capacité à corréler les données multi-cloud. Critère de validation : la réduction démontrée des chemins d'attaque exploitables.",
+      "topic": "risques",
+      "generated_at": "2026-12-16T17:12:35.337399+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": false,
+      "reviewed": false,
+      "summary_version": 2
+    },
     {
       "id": "a8f80b84465a8b236d36",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
@@ -270,7 +297,7 @@
     {
       "source": "Microsoft Security",
       "status": "ok",
-      "candidates": 4
+      "candidates": 5
     },
     {
       "source": "Cloudflare Blog",
