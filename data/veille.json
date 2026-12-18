@@ -2,7 +2,7 @@
   "version": 1,
   "status": "ready",
   "generated_at": "2026-12-16T17:12:35.337432+00:00",
-  "checked_at": "2026-12-16T17:12:35.337418+00:00",
+  "checked_at": "2026-12-18T12:40:35.998137+00:00",
   "budget": {
     "month": "2026-12",
     "calls": 10
@@ -297,7 +297,7 @@
     {
       "source": "Microsoft Security",
       "status": "ok",
-      "candidates": 5
+      "candidates": 4
     },
     {
       "source": "Cloudflare Blog",
