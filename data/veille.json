@@ -1,16 +1,17 @@
 {
   "version": 1,
-  "status": "ready",
-  "generated_at": "2026-12-16T17:12:35.337432+00:00",
-  "checked_at": "2026-12-21T15:10:43.374913+00:00",
+  "status": "partial",
+  "generated_at": "2026-12-23T13:44:40.963721+00:00",
+  "checked_at": "2026-12-23T13:44:40.963686+00:00",
   "budget": {
     "month": "2026-12",
-    "calls": 10
+    "calls": 13
   },
   "processed_ids": [
     "00c0d50ee486abcb00dc",
     "318243fd3323f274fb5f",
     "3b737076aa85219aa26e",
+    "4d01301b1d80e278d57a",
     "69e02bce673167be0d5c",
     "6e34c53e954ceae55f78",
     "7715f4c3a35e4345dc52",
@@ -22,6 +23,32 @@
     "ff54bb598a14b0133036"
   ],
   "articles": [
+    {
+      "id": "4d01301b1d80e278d57a",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source_title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "source": "Cloudflare Blog",
+      "published_at": "2026-12-22T17:10:18+00:00",
+      "title": "Défense contre les cyberattaques pilotées par l'IA",
+      "summary": "Cet article examine l'utilisation par des acteurs malveillants de cadres offensifs autonomes basés sur l'intelligence artificielle pour exploiter les infrastructures informatiques. Les attaquants ciblent en priorité les environnements de test et de pré-production souvent moins protégés que la production. Ils exploitent les messages d'erreur et les journaux pour adapter dynamiquement leurs charges utiles et contourner les barrières de sécurité. L'analyse met en lumière la recrudescence des failles de logique applicative par rapport aux injections SQL traditionnelles, ainsi que l'impact critique des identifiants compromis.",
+      "key_points": [
+        "Utilisation croissante de cadres offensifs autonomes par les attaquants",
+        "Ciblage privilégié des environnements de non-production et des pré-productions exposées",
+        "Exploitation automatisée des messages d'erreur et des failles de logique applicative"
+      ],
+      "sisr": "Sécuriser les environnements de pré-production et appliquer une authentification forte sur l'ensemble des points d'accès exposés pour contrer les agents autonomes.",
+      "limits": "Discours éditorial et absence de validation indépendante des données présentées.",
+      "metrics": [],
+      "why_important": "L'automatisation offensive par IA accélère la découverte et l'exploitation des failles de configuration en quelques minutes. Cela oblige les administrateurs à durcir immédiatement les environnements hors production souvent négligés.",
+      "admin_use": "Compétence : Auditer et configurer des règles de filtrage d'accès sur des environnements de staging. Action de lab : Mettre en place un reverse proxy pour restreindre par authentification l'accès aux URLs de pré-production.",
+      "engineer_use": "Décision : Déployer une segmentation stricte entre les réseaux de développement et de production avec une passerelle d'identité unifiée. Critère de validation : Impossibilité totale d'accéder aux services de test sans authentification MFA depuis l'extérieur.",
+      "topic": "risques",
+      "generated_at": "2026-12-23T13:44:37.467332+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
     {
       "id": "ff54bb598a14b0133036",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
@@ -297,7 +324,7 @@
     {
       "source": "Microsoft Security",
       "status": "ok",
-      "candidates": 4
+      "candidates": 5
     },
     {
       "source": "Cloudflare Blog",
