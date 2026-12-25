@@ -1,19 +1,22 @@
 {
   "version": 1,
-  "status": "partial",
-  "generated_at": "2026-12-23T13:44:40.963721+00:00",
-  "checked_at": "2026-12-23T13:44:40.963686+00:00",
+  "status": "ready",
+  "generated_at": "2026-12-25T13:42:11.488019+00:00",
+  "checked_at": "2026-12-25T13:42:11.488005+00:00",
   "budget": {
     "month": "2026-12",
-    "calls": 13
+    "calls": 16
   },
   "processed_ids": [
     "00c0d50ee486abcb00dc",
+    "2ad78352372629f68aa2",
     "318243fd3323f274fb5f",
+    "3219a00f04be9508de35",
     "3b737076aa85219aa26e",
     "4d01301b1d80e278d57a",
     "69e02bce673167be0d5c",
     "6e34c53e954ceae55f78",
+    "73d0c4448500b862dbb7",
     "7715f4c3a35e4345dc52",
     "a8f80b84465a8b236d36",
     "cc4ac10108b54cd524ba",
@@ -23,6 +26,91 @@
     "ff54bb598a14b0133036"
   ],
   "articles": [
+    {
+      "id": "73d0c4448500b862dbb7",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "source_title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-21T16:48:41+00:00",
+      "title": "Impact des frameworks d'attaque agentiques et de CyberStrikeAI sur la défense des réseaux",
+      "summary": "Cet article examine l'émergence des frameworks d'attaque agentiques pilotés par l'intelligence artificielle, tels que CyberStrikeAI, et leur utilisation potentielle par des acteurs malveillants. Ces outils permettent d'automatiser et d'accélérer les phases de découverte, d'exploitation et d'adaptation face aux défenses en place. L'analyse rapporte une observation d'intrusion où plusieurs serveurs ont été compromis rapidement, illustrant la vitesse d'exécution accrue par l'IA. Face à cette menace, les organisations doivent renforcer leur hygiène de sécurité, notamment la gestion des identités, le durcissement de la surface d'attaque et la segmentation réseau.",
+      "key_points": [
+        "Utilisation de l'intelligence artificielle pour automatiser les boucles d'action des attaquants.",
+        "Observation d'une rapidité d'exécution accrue lors d'incidents, comme le déploiement rapide de web shells.",
+        "Nécessité pour les défenseurs de renforcer la surveillance comportementale et l'hygiène de sécurité fondamentale."
+      ],
+      "sisr": "Intégrer la surveillance comportementale et la détection automatisée dans les outils de supervision réseau pour contrer la rapidité d'exécution des attaques assistées par IA.",
+      "limits": "Les informations reposent sur des rapports éditeurs et des observations d'incidents sans validation indépendante exhaustive de l'autonomie réelle de l'IA.",
+      "metrics": [],
+      "why_important": "L'automatisation par l'IA accélère la propagation des attaques, réduisant le temps de réaction des administrateurs à quelques minutes. Cela oblige à automatiser la réponse aux incidents et à renforcer drastiquement la segmentation des réseaux.",
+      "admin_use": "Compétence : Configurer des règles de contrôle d'accès conditionnel et de cloisonnement réseau. Action de lab : Mettre en place un filtrage strict du trafic sortant et superviser les alertes d'intrusion sur des machines Linux.",
+      "engineer_use": "Décision d'architecture : Segmenter les réseaux et restreindre les flux sortants pour limiter la propagation latérale d'un agent offensif automatisé. Critère de validation : Isolation complète des serveurs critiques en cas de compromission d'un nœud périphérique.",
+      "topic": "risques",
+      "generated_at": "2026-12-25T13:42:11.487987+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
+    {
+      "id": "3219a00f04be9508de35",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "source_title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-22T02:00:00+00:00",
+      "title": "Défenses autonomes contre les cadres d'attaque ARTEX",
+      "summary": "Microsoft détaille l'utilisation par des cybercriminels de cadres offensifs autonomes (AOF) tels qu'ARTEX pour accélérer et automatiser les attaques. L'éditeur présente de nouvelles fonctionnalités au sein de sa solution Perception et de Defender pour aider les équipes de sécurité à identifier les faiblesses exploitables, à chasser les menaces par l'analyse comportementale et à automatiser le triage et la remédiation des incidents à grande vitesse.",
+      "key_points": [
+        "Utilisation d'agents IA offensifs par des acteurs malveillants pour automatiser et accélérer les flux d'attaque.",
+        "Déploiement de nouveaux playbooks et agents dans Microsoft Perception pour valider les faiblesses des applications web.",
+        "Automatisation de la chasse aux menaces et de la remédiation pour réduire le délai entre détection et intervention."
+      ],
+      "sisr": "Intégrer des agents de test d'intrusion automatisés et des playbooks de recherche comportementale pour auditer les applications web exposées et anticiper les compromissions d'identités.",
+      "limits": "Le texte provient d'un discours éditeur (Microsoft) présentant ses propres outils, sans évaluation indépendante ni retour d'expérience neutre.",
+      "metrics": [],
+      "why_important": "Les cadres d'attaque autonomes accélèrent la cadence des compromissions, obligeant les équipes à automatiser la détection comportementale pour contrer des menaces en constante adaptation. L'enjeu est de réduire le temps de réponse face à des attaques industrialisées.",
+      "admin_use": "Compétence : Configurer des règles de détection comportementale et analyser des journaux de télémétrie de sécurité. Action de lab : Mettre en place un scénario de simulation d'attaque web pour tester la réactivité des alertes d'un SIEM.",
+      "engineer_use": "Décision : Intégrer des outils de tests d'intrusion automatisés couplés au WAF cloud pour le cloisonnement des applications web exposées. Critère : Validation de la réduction du temps de remédiation sans fausse alerte bloquante.",
+      "topic": "risques",
+      "generated_at": "2026-12-25T13:42:05.673726+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
+    {
+      "id": "2ad78352372629f68aa2",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "source_title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-23T22:22:29+00:00",
+      "title": "Analyse des cadres d'attaque agentiques et IA",
+      "summary": "Cette étude analyse des conversations et configurations issues de serveurs d'attaque agentiques (AOF) exposés. L'examen met en lumière l'utilisation de plusieurs agents autonomes coordonnés par un superviseur, les difficultés de communication entre opérateurs humains et agents, ainsi que l'optimisation des coûts d'inférence par les attaquants. Les chercheurs soulignent la baisse des barrières à l'entrée pour mener ces opérations.",
+      "key_points": [
+        "Utilisation d'agents coordonnés pour des tâches d'attaque automatisées.",
+        "Problèmes fréquents d'alignement et d'interprétation entre opérateurs et agents.",
+        "Faibles coûts d'inférence incitant à la réitération des opérations malveillantes."
+      ],
+      "sisr": "Analyser les journaux de supervision et configurer des mécanismes de détection comportementale pour identifier les activités d'agents autonomes suspects sur le réseau.",
+      "limits": "Discours éditeur issu de recherches en sécurité, absence de validation indépendante des données brutes par une tierce partie neutre.",
+      "metrics": [
+        {
+          "value": 30,
+          "unit": "USD",
+          "label": "coûts d'inférence estimés sur cinq jours ciblant des institutions financières",
+          "evidence": "we estimate that an attacker, using CyberStrikeAI, incurred just $30 in inference costs over five days"
+        }
+      ],
+      "why_important": "L'utilisation d'agents d'intelligence artificielle autonomes par des acteurs malveillants abaisse les barrières opérationnelles tout en réduisant drastiquement les coûts. Cela oblige les administrateurs à durcir la supervision des infrastructures face à des menaces plus rapides et automatisées.",
+      "admin_use": "Compétence : Mettre en place des règles de détection sur les flux sortants et les requêtes répétitives. Action de lab : Simuler des scripts d'énumération automatisés pour observer l'alerte sur un outil SIEM.",
+      "engineer_use": "Décision : Intégrer des passerelles de contrôle d'accès au cloud limitant l'autonomie des agents d'automatisation. Critère : Valider le blocage des requêtes suspectes sans impacter les services légitimes.",
+      "topic": "risques",
+      "generated_at": "2026-12-25T13:42:01.614120+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
     {
       "id": "4d01301b1d80e278d57a",
       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
