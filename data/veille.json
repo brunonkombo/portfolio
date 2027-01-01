@@ -1,11 +1,11 @@
 {
   "version": 1,
   "status": "ready",
-  "generated_at": "2026-12-25T13:42:11.488019+00:00",
-  "checked_at": "2026-12-30T14:15:52.842981+00:00",
+  "generated_at": "2027-01-01T14:55:21.078225+00:00",
+  "checked_at": "2027-01-01T14:55:21.078211+00:00",
   "budget": {
-    "month": "2026-12",
-    "calls": 16
+    "month": "2027-01",
+    "calls": 2
   },
   "processed_ids": [
     "00c0d50ee486abcb00dc",
@@ -19,13 +19,87 @@
     "73d0c4448500b862dbb7",
     "7715f4c3a35e4345dc52",
     "a8f80b84465a8b236d36",
+    "b3539e622f7b96aaaed5",
     "cc4ac10108b54cd524ba",
+    "d08a695ee97c84cb5a98",
     "dbe3e58ab6846be2558e",
     "dd3d6057811a8775f1ca",
     "edd247100ee5207c73a1",
     "ff54bb598a14b0133036"
   ],
   "articles": [
+    {
+      "id": "d08a695ee97c84cb5a98",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "source_title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-30T21:00:00+00:00",
+      "title": "Gestion des menaces d'IA et vulnérabilités Node.js",
+      "summary": "Cet article aborde l'utilisation de frameworks offensifs basés sur l'intelligence artificielle par des groupes malveillants pour automatiser des campagnes de compromission d'identités et d'intégrations cloud. Il détaille également une vulnérabilité critique affectant l'analyse des flux JSON dans Node.js. Pour faire face à ces risques, des solutions de supervision et de détection automatisée proposent des playbooks permettant d'auditer les accès, d'analyser la chronologie des attaques et d'identifier les ressources exposées. Enfin, des recommandations de remédiation ciblées sont suggérées pour révoquer les informations d'identification compromises.",
+      "key_points": [
+        "Exploitation d'intégrations cloud et d'identités de service par automatisation.",
+        "Publication d'une faille critique dans Node.js impactant le traitement du format JSON.",
+        "Utilisation d'agents de détection pour évaluer l'exposition et automatiser la remédiation."
+      ],
+      "sisr": "Déployer des playbooks d'investigation automatisée pour auditer les journaux d'authentification Microsoft Entra ID et repérer les anomalies sur les principaux services connectés.",
+      "limits": "Discours éditeur mettant en avant les outils de la marque, absence de validation indépendante des performances réelles des agents.",
+      "metrics": [
+        {
+          "value": 30,
+          "unit": "USD",
+          "label": "coûts d'inférence en IA engagés par un attaquant sur cinq jours pour cibler des institutions financières",
+          "evidence": "an attacker incurred just $30 in AI inference costs over five days while targeting financial institutions around the world"
+        }
+      ],
+      "why_important": "L'automatisation offensive par IA réduit le coût et le temps des attaques, obligeant les administrateurs à industrialiser la détection comportementale des identités. Cette évolution impose une réactivité accrue pour contrer des compromissions menées à grande échelle.",
+      "admin_use": "Compétence : Analyser les journaux d'audit d'un fournisseur d'identité cloud. Action de lab : Configurer des règles de surveillance pour détecter l'ajout suspect de secrets sur des applications enregistrées.",
+      "engineer_use": "Décision d'architecture : Intégrer des agents de remédiation automatisée tout en maintenant une validation humaine obligatoire pour les actions critiques. Critère de validation : Le taux de faux positifs et la conformité des flux d'authentification.",
+      "topic": "risques",
+      "generated_at": "2027-01-01T14:55:21.078188+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
+    {
+      "id": "b3539e622f7b96aaaed5",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "source_title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "source": "Microsoft Security",
+      "published_at": "2026-12-31T20:00:00+00:00",
+      "title": "MAI Cyber 2 Flash : IA pour la cybersécurité",
+      "summary": "Microsoft présente MAI Cyber 2 Flash, un modèle d'intelligence artificielle conçu pour la cybersécurité proactive et les tests d'intrusion. L'outil vise à réduire les coûts d'inférence pour la découverte de vulnérabilités et l'automatisation des analyses. D'après les évaluations internes de l'éditeur, le modèle offre des performances proches des versions plus onéreuses tout en diminuant la dépense liée à l'IA. Cette approche cherche à rééquilibrer l'asymétrie économique entre attaquants et défenseurs en élargissant la couverture des tests de sécurité.",
+      "key_points": [
+        "Modèle d'IA spécialisé dans la cybersécurité et la découverte de vulnérabilités.",
+        "Réduction notable des coûts d'inférence par rapport aux modèles généralistes.",
+        "Intégration prévue dans les outils d'analyse et de tests d'intrusion de Microsoft."
+      ],
+      "sisr": "Utiliser des agents d'IA pour automatiser l'audit de sécurité des applications et la détection précoce des vulnérabilités sur les infrastructures.",
+      "limits": "Discours éditeur, absence de validation indépendante des performances et des coûts annoncés.",
+      "metrics": [
+        {
+          "value": 85.14,
+          "unit": "%",
+          "label": "taux de succès, tâches de découverte, MDASH",
+          "evidence": "MAI Cyber 2 Flash achieved an 85.14% vulnerability discovery task success rate"
+        },
+        {
+          "value": 90.7,
+          "unit": "%",
+          "label": "taux de succès, GPT-6 Cyber, MDASH",
+          "evidence": "compared with 90.70% for GPT-6 Cyber"
+        }
+      ],
+      "why_important": "La baisse des coûts d'inférence de l'IA permet aux équipes de systématiser les audits de sécurité. Cela modifie la stratégie opérationnelle en rendant les tests d'intrusion continus accessibles à plus d'organisations.",
+      "admin_use": "Compétence : Configurer et superviser un agent d'IA pour l'analyse de vulnérabilités web. Action de lab : Déployer l'agent sur un environnement de test isolé pour auditer une application web et analyser les faux positifs.",
+      "engineer_use": "Décision : Intégrer une approche multi-modèle pour croiser les résultats d'audit. Critère de validation : Mesurer l'augmentation du taux de couverture des vulnérabilités sans dépasser le budget d'inférence.",
+      "topic": "risques",
+      "generated_at": "2027-01-01T14:55:17.989403+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "truncated": true,
+      "reviewed": false,
+      "summary_version": 2
+    },
     {
       "id": "73d0c4448500b862dbb7",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
@@ -407,7 +481,7 @@
     {
       "source": "Cisco Networking",
       "status": "ok",
-      "candidates": 3
+      "candidates": 2
     },
     {
       "source": "Microsoft Security",
